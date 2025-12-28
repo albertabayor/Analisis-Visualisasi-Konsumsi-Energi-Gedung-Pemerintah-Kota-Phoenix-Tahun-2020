@@ -1,0 +1,14 @@
+# Requirements untuk Tugas Visualisasi Analisis Data
+# Install dengan: pip install -r requirements.txt
+
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+folium>=0.14.0
+kaleido>=0.2.0  # Untuk export static images dari plotly
+ipywidgets>=8.0.0
+ipython>=8.0.0
+jupyter>=1.0.0
+nbformat>=5.0.0
